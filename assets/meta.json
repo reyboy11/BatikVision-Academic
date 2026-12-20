@@ -1,0 +1,22 @@
+{
+  "class_names": [
+    "cendrawasih",
+    "ceplok",
+    "kawung",
+    "keraton",
+    "lasem",
+    "megamendung",
+    "parang",
+    "pekalongan",
+    "sekar",
+    "sidoluhur"
+  ],
+  "img_size": 224,
+  "use_clahe": false,
+  "scenario": "Skenario 1",
+  "scenario_description": "Dataset asli",
+  "model": "Model 3",
+  "validation_mAP_cosine_percent": 36.6084,
+  "gallery_size": 371,
+  "similarity": "cosine"
+}
